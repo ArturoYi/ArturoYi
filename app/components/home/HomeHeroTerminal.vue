@@ -1,9 +1,9 @@
 <template>
   <img
-    src="/images/arturoyi-avatar-cutout.webp"
+    src="/images/arturoyi-avatar.webp"
     alt="ArturoYi"
-    width="300"
-    height="343"
+    width="320"
+    height="377"
     class="hero-avatar mx-auto h-auto w-full max-w-[220px] sm:max-w-[260px] lg:max-w-[300px] object-contain"
   >
 </template>

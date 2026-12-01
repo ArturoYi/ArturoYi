@@ -25,7 +25,7 @@ const nav = computed(
   >
     <UButton
       :to="nav?.articlesPath ?? '/articles'"
-      label="文章"
+      label="博文"
       color="neutral"
       variant="ghost"
       :block="mobile"
