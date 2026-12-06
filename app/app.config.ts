@@ -13,6 +13,8 @@ export default defineAppConfig({
     floatingInput: false,
     // 是否启用「用 AI 解释」功能
     explainWithAi: false,
+    // 是否启用 AI 助手
+    enabled: false,
   },
 
   // 导航栏布局配置

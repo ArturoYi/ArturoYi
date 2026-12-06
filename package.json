@@ -17,13 +17,13 @@
     "@nuxt/content": "^3.16.2",
     "better-sqlite3": "^12.11.1",
     "docus": "latest",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "opentype.js": "^2.0.0",
     "ufo": "^1.6.4"
   },
   "devDependencies": {
-    "@nuxt/kit": "^4.6.4",
-    "@nuxt/schema": "^4.6.4",
+    "@nuxt/kit": "^4.7.1",
+    "@nuxt/schema": "^4.7.1",
     "@vueuse/core": "^15.0.0",
     "debug": "^4.4.3",
     "extend": "^3.0.2",
