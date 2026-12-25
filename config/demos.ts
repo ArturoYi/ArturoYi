@@ -1,5 +1,5 @@
 /**
- * 文档配套示例工程目录。
+ * 文档配套示例与站点收藏目录。
  *
  * 放置 zip：
  *   public/downloads/<category>/<filename>
@@ -17,8 +17,9 @@
  * 也可用栏目目录名（3.android）。新增示例：放入 zip 并在下方登记。
  * 加入 zip 后如需显示体积，重启一次 nuxt dev。
  *
- * 不提供 zip、只跳到外部仓库时，省略 filename，填写 href。
+ * 不提供 zip、只跳到外部站点或仓库时，省略 filename，填写 href。
  * 目录页主按钮会打开该链接，不再显示下载。
+ * 第三方站点用 category: "sites"。
  *
  * Git LFS（.gitattributes 已跟踪 public/downloads 下的 zip）：
  *   1. 安装：brew install git-lfs
@@ -88,6 +89,26 @@ export const demoProjects: DemoProject[] = [
     docs: "/blog/picdepot",
     icon: "i-lucide-images",
     tags: ["Nuxt", "Cloudflare"],
+  },
+  {
+    id: "workbuddy",
+    title: "WorkBuddy",
+    description:
+      "腾讯出品的全场景 AI 办公工作台。用自然语言下达任务，自主规划执行并交付文档、表格、PPT 等成果。",
+    category: "sites",
+    href: "https://www.workbuddy.cn/",
+    icon: "i-lucide-sparkles",
+    tags: ["腾讯", "AI 办公"],
+  },
+  {
+    id: "ardot",
+    title: "Ardot",
+    description:
+      "腾讯设计出品的 AI 智能设计工具。支持文生 UI、矢量编辑、多人协作，以及设计到开发交付。",
+    category: "sites",
+    href: "https://ardot.tencent.com/",
+    icon: "i-lucide-pen-line",
+    tags: ["腾讯", "设计"],
   },
 ];
 

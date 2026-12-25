@@ -25,18 +25,18 @@ const filteredDemos = computed(() => {
 
 const heading = computed(() => {
   if (!activeCategoryToken.value) {
-    return { title: "示例项目", description: `共 ${filteredDemos.value.length} 个` };
+    return { title: "示例与站点", description: `共 ${filteredDemos.value.length} 个` };
   }
   const meta = resolveDemoCategoryMeta(activeCategoryToken.value, categories.value);
   return {
-    title: `${meta.title} 示例`,
+    title: meta.title,
     description: `共 ${filteredDemos.value.length} 个`,
   };
 });
 
 useSeo({
-  title: "示例项目",
-  description: "文档配套的可运行示例，按栏目分类，可直接下载。",
+  title: "示例与站点",
+  description: "文档配套示例与常用站点，按分类浏览，可下载或直接打开。",
   type: "website",
 });
 </script>
@@ -50,7 +50,7 @@ useSeo({
 
     <UPageBody>
       <div v-if="!filteredDemos.length" class="text-muted text-sm">
-        该分类暂无示例。
+        该分类暂无内容。
       </div>
 
       <div v-else class="flex flex-col gap-3">

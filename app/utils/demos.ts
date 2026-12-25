@@ -14,6 +14,7 @@ const FALLBACK_CATEGORY_TITLES: Record<string, string> = {
   ios: "iOS",
   flutter: "Flutter",
   web: "Web",
+  sites: "站点",
   other: "其他",
 };
 
