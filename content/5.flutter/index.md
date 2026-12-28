@@ -12,5 +12,6 @@ navigation:
 
 面试题单独放在 [面试](/articles?cat=6.interview) 栏目，这两篇同时挂了 Flutter，归档里选 Flutter 或面试都能筛到：
 
-- [高频面试题 1](/interview/flutter-interview1)
-- [高频面试题 2](/interview/flutter-interview2)
+- [高频面试题 1](/interview/experience/flutter-interview1)
+- [高频面试题 2](/interview/experience/flutter-interview2)
+- [Flutter 理论知识](/interview/theory/flutter)

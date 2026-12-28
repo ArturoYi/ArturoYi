@@ -84,8 +84,16 @@ export default defineNuxtConfig({
       prerender: false,
       headers: { "cache-control": "public, max-age=86400" },
     },
-    // 面试栏目没有落地页，根路径落到第一篇真题
-    "/interview": { redirect: "/interview/flutter-interview1" },
+    // 旧面经路径，迁到「面经」章之后仍能打开
+    "/interview/flutter-interview1": {
+      redirect: "/interview/experience/flutter-interview1",
+    },
+    "/interview/flutter-interview2": {
+      redirect: "/interview/experience/flutter-interview2",
+    },
+    "/ios/ios-interview1": {
+      redirect: "/interview/experience/ios-interview1",
+    },
   },
 
   // @nuxt/content 内容模块配置
@@ -132,6 +140,7 @@ export default defineNuxtConfig({
             "toml",
             "xml",
             "sql",
+            "objc",
           ],
         },
       },
